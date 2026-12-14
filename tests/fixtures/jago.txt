@@ -1,0 +1,17 @@
+ 58 | 000
+ 96 | Jago
+ 92 | SITI RAHAYU
+ 84 | BRI - 612345678901234
+ 23 | JE  XL  EE  {RS  ©  |  SN  A  ——
+ 90 | Rp1.497.000
+ 96 | Transaction ID
+ 33 | 261214JAGBIDJAO0012345
+ 96 | Account Source
+ 92 | ANDI PRATAMA
+ 96 | Jago 100012345678
+ 95 | Transaction date & time
+ 93 | 14 Dec 2026, 12:04 WIB
+ 33 | em Com Simi Can £ i mY em Se 0 an  3 Com i "aa Cam gp Sp wm bi im Bi sm
+ 95 | This receipt is legitimate proof of transaction
+ 95 | Have a question?
+ 96 | Ask Tanya Jago 24/7

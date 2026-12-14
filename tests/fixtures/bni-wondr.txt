@@ -1,0 +1,11 @@
+wondr by BNI
+Transfer Berhasil!
+Tanggal Transaksi   14 Desember 2026 19:02 WIB
+Rekening Debet   BUDI SANTOSO - 0123456789
+Rekening Tujuan   BCA - 5550001112
+Nama Penerima   DEWI LESTARI
+Nominal   Rp 2.000.000
+Biaya Admin   Rp 0
+Total   Rp 2.000.000
+No. Referensi   JRN20261214190201
+Berita   cicilan

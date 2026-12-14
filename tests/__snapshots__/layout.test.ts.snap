@@ -1,0 +1,64 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`58mm receipt > matches snapshot 1`] = `
+" TOKO MAJU JAYA
+       Jl. Merdeka No. 10
+            Bandung
+      Telp: 0812-3456-7890
+================================
+         BUKTI TRANSFER
+--------------------------------
+Bank       : BRI
+Status     : BERHASIL
+Jenis      : Transfer Antar Bank
+Tanggal    : 14 Des 2026
+             10:22:05 WIB
+No. Ref    : 230456789012
+--------------------------------
+Pengirim   : BUDI SANTOSO
+Bank Asal  : BRI
+Rek. Asal  : 0123********456
+Penerima   : SITI AMINAH
+Bank Tujuan: BCA
+Rek. Tujuan: 1234567890
+Berita     : bayar pesanan
+--------------------------------
+Nominal    : Rp 100.000
+Biaya Admin: Rp 2.500
+Total      : Rp 102.500
+--------------------------------
+Terima kasih atas kunjungan Anda
+ Simpan struk ini sebagai bukti
+   Dicetak: 14/12/2026 14:30"
+`;
+
+exports[`80mm receipt > matches snapshot 1`] = `
+"     TOKO MAJU JAYA
+               Jl. Merdeka No. 10
+                    Bandung
+              Telp: 0812-3456-7890
+================================================
+                 BUKTI TRANSFER
+------------------------------------------------
+Bank       : BRI
+Status     : BERHASIL
+Jenis      : Transfer Antar Bank
+Tanggal    : 14 Des 2026 10:22:05 WIB
+No. Ref    : 230456789012
+------------------------------------------------
+Pengirim   : BUDI SANTOSO
+Bank Asal  : BRI
+Rek. Asal  : 0123********456
+Penerima   : SITI AMINAH
+Bank Tujuan: BCA
+Rek. Tujuan: 1234567890
+Berita     : bayar pesanan
+------------------------------------------------
+Nominal    : Rp 100.000
+Biaya Admin: Rp 2.500
+Total      : Rp 102.500
+------------------------------------------------
+        Terima kasih atas kunjungan Anda
+         Simpan struk ini sebagai bukti
+           Dicetak: 14/12/2026 14:30"
+`;

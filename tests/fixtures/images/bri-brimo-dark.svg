@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280">
+  <rect width="720" height="1280" fill="#121212"/>
+  <rect width="720" height="120" fill="#00529c"/>
+  <text x="40" y="78" font-family="Helvetica" font-size="44" font-weight="bold" fill="#121212">BRImo</text>
+  <text x="360" y="200" font-family="Helvetica" font-size="34" font-weight="bold" fill="#1a7f37" text-anchor="middle">Transaksi Berhasil</text>
+  <text x="360" y="270" font-family="Helvetica" font-size="48" font-weight="bold" fill="#eeeeee" text-anchor="middle">Rp100.000</text>
+  <text x="360" y="320" font-family="Helvetica" font-size="24" fill="#aaaaaa" text-anchor="middle">14 Desember 2026, 10:22:05 WIB</text>
+  <g font-family="Helvetica" font-size="26" fill="#dddddd">
+    <text x="40" y="400">No. Ref</text><text x="680" y="400" text-anchor="end">230456789012</text>
+    <text x="40" y="470">Sumber Dana</text>
+    <text x="40" y="510" font-weight="bold">BUDI SANTOSO</text>
+    <text x="40" y="545" fill="#aaaaaa">BANK BRI - 0123 **** **** 456</text>
+    <text x="40" y="620">Tujuan</text>
+    <text x="40" y="660" font-weight="bold">SITI AMINAH</text>
+    <text x="40" y="695" fill="#aaaaaa">Bank BCA - 1234567890</text>
+    <text x="40" y="780">Jenis Transaksi</text><text x="680" y="780" text-anchor="end">Transfer Antar Bank</text>
+    <text x="40" y="840">Catatan</text><text x="680" y="840" text-anchor="end">bayar pesanan</text>
+    <text x="40" y="920">Nominal</text><text x="680" y="920" text-anchor="end">Rp100.000</text>
+    <text x="40" y="980">Biaya Admin</text><text x="680" y="980" text-anchor="end">Rp2.500</text>
+    <text x="40" y="1060" font-weight="bold">Total Transaksi</text><text x="680" y="1060" text-anchor="end" font-weight="bold">Rp102.500</text>
+  </g>
+</svg>

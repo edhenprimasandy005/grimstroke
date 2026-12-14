@@ -1,0 +1,18 @@
+BRImo
+Transaksi Berhasil
+Rp100.000
+14 Desember 2026, 10:22:05 WIB
+No. Ref   230456789012
+Sumber Dana
+BUDI SANTOSO
+BANK BRI
+0123 **** **** 456
+Tujuan
+SITI AMINAH
+Bank BCA
+1234567890
+Jenis Transaksi   Transfer Antar Bank
+Catatan   bayar pesanan
+Nominal   Rp100.000
+Biaya Admin   Rp2.500
+Total Transaksi   Rp102.500

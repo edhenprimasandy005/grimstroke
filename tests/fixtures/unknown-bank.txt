@@ -1,0 +1,7 @@
+Bukti Transfer
+Transaksi Sukses
+Tgl. Transaksi : 2026-12-14 09:10:11
+Dari : JOKO - 112233445566
+Ke : MAYA - 998877665544
+Jumlah : IDR 3,250,000.00
+No. Ref : 99887766

@@ -1,0 +1,10 @@
+DANA
+Kirim Uang Berhasil
+Rp50.000
+Ke   AHMAD FAUZI - 0812****7788
+Dari   DANA - Saldo
+Jumlah   Rp50.000
+Biaya   Gratis
+Total Bayar   Rp50.000
+ID Transaksi   20261214101112131415
+Tanggal   14 Des 2026 • 21:30

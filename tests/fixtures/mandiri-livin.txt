@@ -1,0 +1,17 @@
+livin' by mandiri
+Transfer Berhasil
+Rp 75.000
+Penerima
+RINA KUSUMA
+BNI - 0987654321
+Sumber Dana
+BUDI SANTOSO
+1370012345678
+Nominal Transfer   Rp 75.000,00
+Biaya Transfer   Rp 2.500,00
+Total Transaksi   Rp 77.500,00
+No. Referensi   2612140001234567
+Tanggal   Waktu
+14 Des 2026   13:45:10 WIB
+Metode Transfer   BI-FAST
+Keterangan   -

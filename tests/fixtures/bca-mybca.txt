@@ -1,0 +1,11 @@
+myBCA
+Transfer Berhasil
+Rp 250.000,00
+Tanggal   14 Des 2026
+Waktu   08:15:30 WIB
+No. Referensi   B2612140815301234
+Rekening Sumber   BUDI SANTOSO
+Rekening Tujuan   7890123456
+Nama Penerima   ANDI WIJAYA
+Bank Tujuan   BCA
+Berita   bayar kos
